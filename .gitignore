@@ -1,0 +1,25 @@
+# 本地凭据 / 用户数据（绝对不要提交）
+user_profile.json
+config.json
+analysis_history.json
+self_check.txt
+tasks.json
+tasks1.json
+tasks_dangtuan.json
+tasks_shetuan.json
+
+# 浏览器资料、内置照片压缩包与解压结果、打包产物
+browser_profile/
+profiles/
+dist/
+build/
+*.exe
+*.zip
+*.bak-*
+*.log
+
+# Python 缓存与虚拟环境
+__pycache__/
+*.py[cod]
+.venv/
+venv/

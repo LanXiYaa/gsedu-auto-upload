@@ -1,0 +1,21 @@
+[
+  {
+    "event_name": "示例活动名称",
+    "location": "示例地点",
+    "count": 1,
+    "total_time": 2,
+    "certifier": "证明人姓名",
+    "organization": "认证机构名称",
+    "date": "2026-08-24",
+    "files": [
+      "C:/path/to/proof1.jpg",
+      "C:/path/to/proof2.jpg"
+    ],
+    "root_category_id": "919118377110077442",
+    "category_id": "919118377143631872",
+    "event_category_id": "919119187080511488",
+    "event_category_name": "党团活动",
+    "term_archive_selected": 1,
+    "action_state": 1
+  }
+]

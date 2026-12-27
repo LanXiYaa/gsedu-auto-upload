@@ -1,0 +1,13 @@
+# 核心依赖（命令行版与图形版都需要）
+requests
+
+# 图形版「一键自动抓参」需要
+playwright
+
+# 可选：直接读取 PDF / Excel / Word 清单
+pypdf
+openpyxl
+python-docx
+
+# 可选：自行重新打包 exe 时需要
+pyinstaller
