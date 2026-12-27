@@ -9,7 +9,9 @@
 > - `profiles/`：内置配置的照片压缩包与解压后的学生照片；
 > - `dist/`：打包好的 exe（约 280 MB，超过 GitHub 单文件限制，且内嵌上述照片）。
 >
-> 需要可执行文件或内置配置包的，请向维护者获取或在本地自行打包。
+> 可直接下载的 Windows 可执行文件见 **[Releases · v1.0.0](https://github.com/LanXiYaa/gsedu-auto-upload/releases/tag/v1.0.0)**：
+> [`ZongsuAutoUpload-v1.0.0.exe`](https://github.com/LanXiYaa/gsedu-auto-upload/releases/download/v1.0.0/ZongsuAutoUpload-v1.0.0.exe)（约 283 MB）。
+> 新版 exe 已把两套内置配置压缩包嵌入程序内部；仓库仍只放源码。
 
 ## 功能
 
